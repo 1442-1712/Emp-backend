@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyi
+
+# Virtual environment
+venv/
+.env/
+.env.bak/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Angular
+node_modules/
+dist/
